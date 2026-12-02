@@ -42,7 +42,7 @@ header h1 { margin: 0; font-size: 1.6rem; }
 
 .grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;   /* 한 줄에 아이콘 2개 */
+  grid-template-columns: 1fr;       /* 한 줄에 이미지 하나 */
   gap: 12px;
   padding: 12px;
 }
