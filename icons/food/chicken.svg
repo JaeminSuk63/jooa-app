@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 바구니 -->
+  <path d="M20 120 H180 L164 176 H36 Z" fill="#c98b4b" stroke="#4a3426" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke="#a46c33" stroke-width="3"><path d="M30 138 H170 M36 156 H164"/></g>
+  <!-- 닭다리 -->
+  <g stroke="#4a3426" stroke-width="4" stroke-linejoin="round">
+    <g transform="rotate(-30 70 90)">
+      <rect x="64" y="96" width="12" height="34" rx="6" fill="#fff3e0"/>
+      <circle cx="64" cy="132" r="7" fill="#fff3e0"/><circle cx="76" cy="132" r="7" fill="#fff3e0"/>
+      <ellipse cx="70" cy="72" rx="28" ry="34" fill="#d8862e"/>
+    </g>
+    <g transform="rotate(25 132 90)">
+      <rect x="126" y="96" width="12" height="34" rx="6" fill="#fff3e0"/>
+      <circle cx="126" cy="132" r="7" fill="#fff3e0"/><circle cx="138" cy="132" r="7" fill="#fff3e0"/>
+      <ellipse cx="132" cy="72" rx="28" ry="34" fill="#cf7a22"/>
+    </g>
+    <ellipse cx="100" cy="104" rx="34" ry="24" fill="#e0943a"/>
+  </g>
+  <!-- 튀김옷 -->
+  <g fill="#f2b766">
+    <circle cx="60" cy="64" r="4"/><circle cx="78" cy="80" r="3"/><circle cx="130" cy="60" r="4"/>
+    <circle cx="144" cy="78" r="3"/><circle cx="90" cy="100" r="4"/><circle cx="112" cy="108" r="3"/>
+  </g>
+</svg>

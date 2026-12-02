@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <ellipse cx="100" cy="174" rx="34" ry="7" fill="#2a2a2a"/>
+  <path d="M22 100 H178 Q172 168 100 172 Q28 168 22 100 Z" fill="#3b3b3b" stroke="#222" stroke-width="4"/>
+  <ellipse cx="100" cy="100" rx="78" ry="22" fill="#d9381e" stroke="#222" stroke-width="4"/>
+  <g fill="none" stroke="#f3d27a" stroke-width="4" stroke-linecap="round">
+    <path d="M44 104 q10 -8 20 0 t20 0"/>
+    <path d="M120 108 q10 -8 20 0 t20 0"/>
+  </g>
+  <!-- 새우 -->
+  <path d="M70 96 q-4 -14 12 -14 q14 2 10 16" fill="none" stroke="#ff7f50" stroke-width="8" stroke-linecap="round"/>
+  <!-- 홍합 -->
+  <ellipse cx="128" cy="94" rx="16" ry="8" fill="#2b2140" stroke="#111" stroke-width="2" transform="rotate(-15 128 94)"/>
+  <!-- 오징어 -->
+  <circle cx="104" cy="106" r="7" fill="none" stroke="#fff3e8" stroke-width="4"/>
+  <!-- 파 -->
+  <g fill="#4caf50"><circle cx="90" cy="110" r="3"/><circle cx="148" cy="102" r="3"/><circle cx="56" cy="96" r="3"/></g>
+  <!-- 김 -->
+  <g fill="none" stroke="#bbb" stroke-width="4" stroke-linecap="round">
+    <path d="M80 60 q-8 -10 0 -20 q8 -10 0 -20"/>
+    <path d="M120 60 q-8 -10 0 -20 q8 -10 0 -20"/>
+  </g>
+</svg>

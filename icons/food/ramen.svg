@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 양은냄비 -->
+  <rect x="2" y="104" width="26" height="10" rx="5" fill="#d4a72c" stroke="#4a3426" stroke-width="3"/>
+  <rect x="172" y="104" width="26" height="10" rx="5" fill="#d4a72c" stroke="#4a3426" stroke-width="3"/>
+  <path d="M24 92 H176 V160 Q176 176 160 176 H40 Q24 176 24 160 Z" fill="#f0c43a" stroke="#4a3426" stroke-width="4"/>
+  <ellipse cx="100" cy="92" rx="76" ry="20" fill="#e8742a" stroke="#4a3426" stroke-width="4"/>
+  <g fill="none" stroke="#f7dc8a" stroke-width="5" stroke-linecap="round">
+    <path d="M40 94 q8 -8 16 0 t16 0 t16 0"/>
+    <path d="M112 98 q8 -8 16 0 t16 0 t16 0"/>
+  </g>
+  <!-- 계란 -->
+  <ellipse cx="100" cy="90" rx="22" ry="12" fill="#ffffff" stroke="#ddd" stroke-width="2"/>
+  <circle cx="100" cy="90" r="8" fill="#f5b400"/>
+  <!-- 파 -->
+  <g fill="#4caf50"><circle cx="66" cy="98" r="3"/><circle cx="138" cy="86" r="3"/><circle cx="148" cy="100" r="3"/></g>
+  <g fill="none" stroke="#bbb" stroke-width="4" stroke-linecap="round">
+    <path d="M70 58 q-8 -10 0 -20 q8 -10 0 -20"/>
+    <path d="M130 58 q-8 -10 0 -20 q8 -10 0 -20"/>
+  </g>
+</svg>

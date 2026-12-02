@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <g stroke="#4a3426" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 배 -->
+    <ellipse cx="100" cy="142" rx="54" ry="48" fill="#f6c89f"/>
+    <circle cx="100" cy="150" r="3" fill="#4a3426"/>
+    <!-- 걷어 올린 셔츠 -->
+    <path d="M46 118 Q50 82 100 80 Q150 82 154 118 Q100 104 46 118 Z" fill="#5b9bd5"/>
+    <!-- 얼굴 -->
+    <circle cx="100" cy="46" r="30" fill="#f6c89f"/>
+    <circle cx="90" cy="44" r="3.5" fill="#4a3426"/>
+    <circle cx="110" cy="44" r="3.5" fill="#4a3426"/>
+    <path d="M83 37 L94 32 M117 37 L106 32" fill="none"/>
+    <path d="M89 62 Q100 54 111 62" fill="none"/>
+    <!-- 배를 가리키는 팔과 손가락 -->
+    <path d="M146 96 Q172 122 154 146 L124 146" fill="none" stroke-width="16"/>
+    <path d="M146 96 Q172 122 154 146 L124 146" fill="none" stroke="#f6c89f" stroke-width="9"/>
+    <circle cx="156" cy="146" r="10" fill="#f6c89f"/>
+  </g>
+  <!-- 꼬르륵 -->
+  <g fill="none" stroke="#ff8a3d" stroke-width="5" stroke-linecap="round">
+    <path d="M14 128 q6 -9 12 0 q6 9 12 0"/>
+    <path d="M18 154 q6 -9 12 0 q6 9 12 0"/>
+  </g>
+</svg>
